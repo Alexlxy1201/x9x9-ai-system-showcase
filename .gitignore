@@ -1,0 +1,11 @@
+# This showcase is deny-by-default. Only the public documentation and approved
+# visual assets below are allowed into version control.
+*
+!.gitignore
+!README.md
+!SHOWCASE_SCOPE.md
+!assets/
+!assets/x9-logo.svg
+!assets/x9-system-hero.png
+!docs/
+!docs/product-overview.md

@@ -1,0 +1,141 @@
+<div align="center">
+  <img src="assets/x9-logo.svg" width="76" alt="X9 logo">
+  <h1>X9 AI Creator &amp; Lead Operations System</h1>
+  <p><strong>AI-powered discovery, qualification, outreach, and relationship operations</strong></p>
+  <p>
+    <img alt="Portfolio Showcase" src="https://img.shields.io/badge/Portfolio-Product_Showcase-3370ff">
+    <img alt="Source Private" src="https://img.shields.io/badge/Source-Private-172033">
+    <img alt="Documentation Only" src="https://img.shields.io/badge/Repository-Documentation_Only-6f42c1">
+  </p>
+</div>
+
+![X9 system workflow concept](assets/x9-system-hero.png)
+
+> This public repository is a product showcase only. It contains no application
+> source code, credentials, production configuration, customer data, or internal
+> operating details.
+
+## Overview
+
+X9 is an end-to-end operations platform designed for cross-border e-commerce
+creator collaboration and business lead development. It brings fragmented
+discovery, qualification, assignment, outreach, follow-up, and performance
+tracking into one governed workflow.
+
+The system combines AI-assisted decision support with explicit human review.
+Teams can work faster without giving up ownership, traceability, or operational
+control.
+
+**中文简介：** X9 面向跨境电商达人合作与外贸线索运营，将采集、去重、
+AI 评估、人工审核、分配、触达、回复同步和数据分析整合为一个完整工作流。
+
+## Product at a glance
+
+| Business need | X9 response |
+| --- | --- |
+| Information is scattered across channels | Unified creator and lead records |
+| Manual qualification is slow and inconsistent | AI-assisted scoring, tagging, and prioritization |
+| Team ownership is difficult to track | Claiming, assignment, and role-based workflows |
+| Outreach is repetitive | Assisted content preparation and follow-up orchestration |
+| Replies and next actions are easily missed | Response synchronization and lifecycle tracking |
+| Managers lack a complete operating view | Dashboards, history, and governance controls |
+
+## End-to-end workflow
+
+```mermaid
+flowchart LR
+    A["Multi-source discovery"] --> B["Intake & normalization"]
+    B --> C["Unified records & deduplication"]
+    C --> D["AI qualification"]
+    D --> E["Human review gate"]
+    E --> F["Claiming & assignment"]
+    F --> G["Personalized outreach"]
+    G --> H["Reply & follow-up tracking"]
+    H --> I["Analytics & lifecycle decisions"]
+    I -. "feedback" .-> D
+```
+
+## Core capabilities
+
+### Discover and organize
+
+- Multi-source creator and business-lead acquisition
+- Standardized records with duplicate detection
+- Search, filtering, tagging, and saved working views
+
+### Qualify with AI
+
+- AI-assisted fit assessment and prioritization
+- Structured tags, summaries, and next-action recommendations
+- Human approval checkpoints before sensitive actions
+
+### Operate as a team
+
+- Claiming, assignment, ownership history, and status transitions
+- Role-based experiences for operators, managers, and administrators
+- Shared queues that reduce collision and duplicated outreach
+
+### Engage and learn
+
+- Assisted outreach preparation and reusable knowledge
+- Follow-up and reply synchronization
+- Operational dashboards and lifecycle analysis
+
+## High-level system design
+
+```mermaid
+flowchart TB
+    S["Creator sources & business lead channels"]
+    X["Role-based web workspaces"]
+    O["Workflow & operations services"]
+    A["AI capability layer"]
+    D["Unified operational data"]
+    G["Governance, audit & analytics"]
+
+    S --> O
+    X <--> O
+    O <--> A
+    O <--> D
+    A <--> D
+    O --> G
+    D --> G
+```
+
+The implementation uses a modern web application architecture with an
+API-oriented service layer, relational operational data, AI model integration,
+and browser-assisted acquisition workflows. The public showcase intentionally
+stays at product and system-design level.
+
+## Design principles
+
+- **Human-in-the-loop:** AI recommends; people retain control over important
+  operational decisions.
+- **One operational record:** teams act from a shared, traceable view of each
+  creator or lead.
+- **Workflow before automation:** clear states, ownership, and exceptions make
+  automation reliable.
+- **Privacy by design:** credentials, private data, and implementation details
+  remain outside this repository.
+- **Extensible capabilities:** acquisition sources, model providers, and
+  workflow modules can evolve independently.
+
+## Why it matters
+
+X9 turns a collection of manual tasks into a measurable operating system. The
+product is designed to reduce duplicate work, improve prioritization, make
+ownership visible, preserve interaction history, and help teams scale a
+relationship-driven process with consistent controls.
+
+## Explore the product
+
+- [Product overview](docs/product-overview.md) — deeper view of the problem,
+  capability model, lifecycle, and architecture decisions
+- [Showcase scope](SHOWCASE_SCOPE.md) — exactly what is and is not published
+
+## Repository notice
+
+This repository is provided for portfolio review and product discussion. The
+X9 application source, deployment assets, schemas, private documentation, and
+operational data remain in a separate private repository. No license to the
+private implementation is granted.
+
