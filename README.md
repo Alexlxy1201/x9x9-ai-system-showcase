@@ -29,6 +29,21 @@ control.
 **中文简介：** X9 面向跨境电商达人合作与外贸线索运营，将采集、去重、
 AI 评估、人工审核、分配、触达、回复同步和数据分析整合为一个完整工作流。
 
+## Detailed design case study
+
+The private implementation and its internal documentation were reviewed to
+produce the public design views below. The diagrams reflect the real product
+structure and workflows, while implementation details, endpoints, field-level
+schemas, operating data, and private rules remain redacted.
+
+| Design view | What it explains |
+| --- | --- |
+| [System architecture](docs/system-architecture.md) | Actors, product surfaces, service boundaries, background processing, shared capabilities, and technology choices |
+| [Workflow design](docs/workflow-design.md) | Acquisition command loop, AI decision pipeline, human review, outreach lifecycle, campaign automation, and business-lead flow |
+| [Experience design](docs/experience-design.md) | Role-based information architecture, page inventory, key screen anatomy, interaction patterns, and visual language |
+| [Domain design](docs/domain-design.md) | Conceptual entities, relationships, ownership, lifecycle state, deduplication, events, and metric contracts |
+| [Product overview](docs/product-overview.md) | Product context, goals, capability model, and design rationale |
+
 ## Product at a glance
 
 | Business need | X9 response |
@@ -128,8 +143,11 @@ relationship-driven process with consistent controls.
 
 ## Explore the product
 
-- [Product overview](docs/product-overview.md) — deeper view of the problem,
-  capability model, lifecycle, and architecture decisions
+- [System architecture](docs/system-architecture.md)
+- [Workflow design](docs/workflow-design.md)
+- [Experience design](docs/experience-design.md)
+- [Domain design](docs/domain-design.md)
+- [Product overview](docs/product-overview.md)
 - [Showcase scope](SHOWCASE_SCOPE.md) — exactly what is and is not published
 
 ## Repository notice
@@ -138,4 +156,3 @@ This repository is provided for portfolio review and product discussion. The
 X9 application source, deployment assets, schemas, private documentation, and
 operational data remain in a separate private repository. No license to the
 private implementation is granted.
-
