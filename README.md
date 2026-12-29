@@ -1,12 +1,18 @@
+# X9 AI · 达人采集、智能匹配与自动化客户开发
+
+**[查看合并后的案例与互动演示 ↗](https://alexlxy1201.github.io/engineering-portfolio/zh/leads.html)** · [English demo](https://alexlxy1201.github.io/engineering-portfolio/leads.html) · [GitHub 设计文档](https://github.com/Alexlxy1201/engineering-portfolio/tree/main/x9)
+
+该项目已并入工程作品集。原始设计资料和旧链接保留在下方，后续更新统一在作品集维护。
+
+X9 now lives in the engineering portfolio. The original documentation remains available below for existing links.
+
+<details>
+<summary>原始产品介绍与设计资料 · Original showcase</summary>
+
 <div align="center">
   <img src="assets/x9-logo.svg" width="76" alt="X9 logo">
   <h1>X9 AI Creator &amp; Lead Operations System</h1>
   <p><strong>AI-powered discovery, qualification, outreach, and relationship operations</strong></p>
-  <p>
-    <img alt="Portfolio Showcase" src="https://img.shields.io/badge/Portfolio-Product_Showcase-3370ff">
-    <img alt="Source Private" src="https://img.shields.io/badge/Source-Private-172033">
-    <img alt="Documentation Only" src="https://img.shields.io/badge/Repository-Documentation_Only-6f42c1">
-  </p>
 </div>
 
 ![X9 system workflow concept](assets/x9-system-hero.png)
@@ -156,3 +162,5 @@ This repository is provided for portfolio review and product discussion. The
 X9 application source, deployment assets, schemas, private documentation, and
 operational data remain in a separate private repository. No license to the
 private implementation is granted.
+
+</details>
